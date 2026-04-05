@@ -1,4 +1,4 @@
-# Crypto Market Realtime Pipeline
+# Real-Time Crypto Market Data Pipeline
 
 Production-grade real-time crypto market data pipeline built with **Kafka, PySpark, Airflow, PostgreSQL, Amazon S3 lakehouse, Snowflake, Docker, and automated data quality testing**.
 
