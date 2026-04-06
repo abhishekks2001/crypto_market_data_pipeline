@@ -104,7 +104,7 @@ crypto-market-realtime-pipeline/
 │
 ├── screenshots/
 ├── requirements.txt
-├── .env.example
+├── .env
 └── README.md
 ```
 
